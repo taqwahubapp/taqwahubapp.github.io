@@ -1,1 +1,1 @@
-{"code": 10, "name": "2.2.1", "size": 63753102, "sha256": "9977f89d4d4f638d7ba43e6c0b2240ca1856b261051bce7107204e5a560cf187", "note": "Test update"}
+{"code": 12, "name": "2.3.1", "size": 63773642, "sha256": "2211ffcf977342342cda2e79b93ff0313b515fb0ae8d718efd8637bb1f986628", "note": "Test of the small update", "patches": {"11": {"size": 95143, "sha256": "38cc892cf5bde706ab95cfeaed6b9267f5e3f1273706ea974bfcb935c5077ca1"}}}
